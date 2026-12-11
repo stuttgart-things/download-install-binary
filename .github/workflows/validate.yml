@@ -27,7 +27,7 @@ jobs:
 
   ansible-lint:
     name: Lint ansible code
-    uses: stuttgart-things/github-workflow-templates/.github/workflows/call-ansible-lint.yaml@1ff2f0c7cb27d361f61cdaf4e2b9eec78140d8b0  # v1.4.4
+    uses: stuttgart-things/github-workflow-templates/.github/workflows/call-ansible-lint.yaml@7d266621e5e67d233ee56ef5e0ec729fe1d44413  # v2.0.0
     with:
       runs-on: dagger-labul
       environment-name: k8s
