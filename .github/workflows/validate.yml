@@ -49,7 +49,10 @@ jobs:
   molecule-test:
     name: Test ansible code w/ molecule
     # needs: ansible-lint
-    uses: stuttgart-things/github-workflow-templates/.github/workflows/call-moluecule-test.yaml@cfb3016e23f3955d990d27bf42659fc94dd2749f # v3.1.0
+    # Not v3.1.0: it pins gofrolist/molecule-action by commit, but the allowed
+    # actions only contain `gofrolist/molecule-action@v*`. GitHub then starts
+    # none of the jobs in this file. This template does not use Dagger.
+    uses: stuttgart-things/github-workflow-templates/.github/workflows/call-moluecule-test.yaml@golang-1.24.0
     with:
       runs-on: dagger-labul
       environment-name: k8s
